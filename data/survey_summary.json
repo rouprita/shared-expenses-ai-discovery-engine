@@ -1,0 +1,74 @@
+{
+  "responses_total": 23,
+  "screened_in_last_3_months": 17,
+  "settlement_time_valid": 16,
+  "time_buckets": {
+    "same_day": 3,
+    "1_3_days": 6,
+    "4_7_days": 3,
+    "7_30_days": 3,
+    "30_plus_days": 1
+  },
+  "main_method_matrix": {
+    "Splitwise": {
+      "same_day": 0,
+      "1_3_days": 1,
+      "4_7_days": 1,
+      "7_30_days": 3,
+      "30_plus_days": 1,
+      "n": 6
+    },
+    "WhatsApp": {
+      "same_day": 1,
+      "1_3_days": 2,
+      "4_7_days": 0,
+      "7_30_days": 0,
+      "30_plus_days": 0,
+      "n": 3
+    },
+    "UPI_split": {
+      "same_day": 1,
+      "1_3_days": 2,
+      "4_7_days": 0,
+      "7_30_days": 0,
+      "30_plus_days": 0,
+      "n": 3
+    },
+    "Notes_or_sheet": {
+      "same_day": 0,
+      "1_3_days": 1,
+      "4_7_days": 1,
+      "7_30_days": 0,
+      "30_plus_days": 0,
+      "n": 2
+    },
+    "Other": {
+      "same_day": 1,
+      "1_3_days": 0,
+      "4_7_days": 1,
+      "7_30_days": 0,
+      "30_plus_days": 0,
+      "n": 2
+    }
+  },
+  "delayed_buckets_7_30_or_30_plus": {
+    "mainly_splitwise": 4,
+    "mainly_splitwise_n": 6,
+    "other_methods": 0,
+    "other_methods_n": 10
+  },
+  "interpretable_open_text_reasons": 8,
+  "reason_codes": {
+    "forgetting_or_laziness": 3,
+    "trust_or_unwillingness": 2,
+    "cash_timing": 1,
+    "clarity_or_paying_on_time": 2
+  },
+  "reason_coding_exclusions": "Two responses were not forced into a reason category: \u201cNothing\u201d and an incomplete \u201cQuickly it was\u201d. Several qualified respondents left the reason blank.",
+  "measurement_caveats": [
+    "The survey asked which method respondents mainly use generally, not which method was used for the recalled expense.",
+    "The 4\u20137 day and 7\u201330 day buckets overlap at day 7. Use \u201cby the 4\u20137 day bucket\u201d for the 12/16 statistic, not \u201cwithin 7 days\u201d.",
+    "The sample is small, self-reported and recruited through one network.",
+    "Group type and share amount may be confounded with main method."
+  ]
+}

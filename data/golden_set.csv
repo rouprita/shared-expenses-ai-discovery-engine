@@ -1,0 +1,21 @@
+item_id,source_id,evidence_text,reviewer_primary_theme,reviewer_secondary_theme,reviewer_journey_stage,reviewer_direction,reviewer_evidence_strength,review_status
+GS01,R01,"After paying a shared cafe bill, only one of six others returned their share; asking privately made the poster feel petty.",social_friction,cash_flow_timing,settlement,pain,direct,pending
+GS02,R01,A reply recommends setting boundaries or using an expense tracker if the same situation happens frequently.,ledger_coordination,social_friction,settlement,workaround,indirect,pending
+GS03,R02,"The poster repeatedly paid for a friend who did not use UPI, and avoided asking because it felt awkward.",payment_rail_friction,social_friction,expense_moment,pain,direct,pending
+GS04,R02,A commenter recommends making a direct request and explaining when the money is needed.,social_friction,cash_flow_timing,settlement,workaround,indirect,pending
+GS05,R03,The poster paid for friends-of-friends and felt uncomfortable requesting each share afterwards.,social_friction,ledger_coordination,settlement,pain,direct,pending
+GS06,R03,The poster reports that a split-payment feature plus two reminders resulted in full repayment in that instance.,immediate_norm,social_friction,settlement,positive,direct,pending
+GS07,R04,"Some attendees’ UPI was not working, so the poster paid more and later struggled to coordinate the split in the group chat.",payment_rail_friction,ledger_coordination,expense_moment,pain,direct,pending
+GS08,R04,A commenter suggests posting the total and per-person amount in the group chat and asking everyone to pay by UPI.,ledger_coordination,clarity_fairness,settlement,workaround,indirect,pending
+GS09,R05,"Some friends settle in weeks or months, while a few balances remained unpaid for more than a year.",willingness_trust,memory_attention,settlement,pain,direct,pending
+GS10,R05,"The poster says in-app and email reminders have not cleared some old balances, and worries about seeming cheap when asking.",social_friction,willingness_trust,settlement,pain,direct,pending
+GS11,R05,A commenter advises not calling near month-end because people may not have money then.,cash_flow_timing,social_friction,settlement,workaround,indirect,pending
+GS12,R06,A roommate avoided repeated conversations about a recorded balance and later removed the shared group record.,willingness_trust,ledger_coordination,settlement,pain,direct,pending
+GS13,R07,The poster says repeated chasing after fronting a bill makes them consider avoiding social outings.,social_friction,ledger_coordination,future_participation,pain,direct,pending
+GS14,R08,"The poster says people mock someone who asks for small trip costs back, so they stay quiet to avoid spoiling the mood.",social_friction,willingness_trust,settlement,pain,direct,pending
+GS15,R08,A reply says the hard part is not splitting the bill but asking to get the money back.,social_friction,clarity_fairness,settlement,pain,indirect,pending
+GS16,G01,A reviewer says waiting and restrictions when adding expenses made the expense-tracking app cumbersome.,tool_access_friction,ledger_coordination,product_usage,pain,direct,pending
+GS17,G02,A reviewer says they could not enter trip expenses and planned to finish the entry from another group member’s phone before uninstalling.,tool_access_friction,ledger_coordination,product_usage,pain,direct,pending
+GS18,R01,The poster says the unpaid share was material because they were a student and the per-person amount multiplied across the group.,cash_flow_timing,social_friction,settlement,pain,direct,pending
+GS19,R03,The reported two reminders were followed by collection of every rupee owed in that particular case.,immediate_norm,memory_attention,settlement,positive,direct,pending
+GS20,R04,A reply proposes a clear per-person amount and a direct UPI request as a way to make the next step explicit.,clarity_fairness,ledger_coordination,settlement,workaround,indirect,pending
